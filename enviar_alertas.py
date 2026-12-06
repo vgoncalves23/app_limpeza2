@@ -74,16 +74,8 @@ print(f"Responsável calculated: {responsavel}")
 print("--------------------------------")
 
 
-if dia_semana == 6:
-    msg_inicio = (
-        f"🤯🤯 *Testando meu funcionamento again! 🤯🤯*\n\n"
-    )
-    enviar_mensagem(msg_inicio)
-
-
 # --- MENSAGEM DE INÍCIO DE ESCALA NA QUARTA-FEIRA (Dia 2) ---
-#if dia_semana == 2:
-if dia_semana == 6:
+if dia_semana == 2:
     msg_inicio = (
         f"🔄 *Nova Escala Iniciada!*\n\n"
         f"A responsável da semana é: *{responsavel}* ✨"
@@ -94,7 +86,7 @@ if dia_semana == 6:
 # --- BLOCOS DE ALERTAS POR RESPONSÁVEL ---
 if responsavel in PESSOAS_ESCALA:
     # Lembrete de Lixo (Quinta [3], Sábado [5] e Segunda [0])
-    if dia_semana in [3, 5, 0, 6]:
+    if dia_semana in [3, 5, 0]:
         msg = (
             f"🗑️ *Lembrete de Lixo ({responsavel})!*\n\n"
             "Atente-se para os lixos do banheiro e cozinha!"
