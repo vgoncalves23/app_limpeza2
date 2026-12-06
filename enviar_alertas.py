@@ -76,7 +76,7 @@ print("--------------------------------")
 
 if dia_semana == 6:
     msg_inicio = (
-        f"🤯 *Testando meu funcionamento again!*\n\n"
+        f"🤯🤯 *Testando meu funcionamento again! 🤯🤯*\n\n"
     )
     enviar_mensagem(msg_inicio)
 
