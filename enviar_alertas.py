@@ -74,6 +74,7 @@ print(f"Responsável calculated: {responsavel}")
 print("--------------------------------")
 
 
+
 # --- MENSAGEM DE INÍCIO DE ESCALA NA QUARTA-FEIRA (Dia 2) ---
 if dia_semana == 2:
     msg_inicio = (
