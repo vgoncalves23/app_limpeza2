@@ -74,6 +74,13 @@ print(f"Responsável calculated: {responsavel}")
 print("--------------------------------")
 
 
+if dia_semana == 6:
+    msg_inicio = (
+        f"🤯 *Testando meu funcionamento again!*\n\n"
+    )
+    enviar_mensagem(msg_inicio)
+
+
 # --- MENSAGEM DE INÍCIO DE ESCALA NA QUARTA-FEIRA (Dia 2) ---
 #if dia_semana == 2:
 if dia_semana == 6:
